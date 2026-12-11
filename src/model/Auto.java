@@ -1,3 +1,4 @@
+//auto
 
 class Auto extends Vehicle {
 

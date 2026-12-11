@@ -1,3 +1,4 @@
+//furgone
 
 class Furgone extends Vehicle {
 
